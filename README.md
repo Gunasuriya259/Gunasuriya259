@@ -1,8 +1,20 @@
-<p align="center"><img src="./midnight-violet-portfolio.svg" width="100%" alt="Midnight Violet portfolio dashboard for Gunasuriya C, featuring four repositories, a tech stack, and frontend internship experience" /></p>
+<p align="center"><img src="./developer-dashboard.svg" width="100%" alt="Midnight dashboard for Gunasuriya C showing featured projects and technical skills" /></p>
+
+<details>
+<summary>Lavender theme</summary>
+
+<img src="./profile-lavender.svg" width="100%" alt="Developer dashboard in the Lavender theme" />
+
+</details>
+
+<details>
+<summary>Forest theme</summary>
+
+<img src="./profile-forest.svg" width="100%" alt="Developer dashboard in the Forest theme" />
+
+</details>
 
 # Gunasuriya C
-
-[Open my interactive portfolio →](https://gunasuriya259.github.io/Gunasuriya259/)
 
 **Computer Science Graduate · AWS · Linux · SQL**
 
@@ -34,7 +46,7 @@ I’m pursuing entry-level cloud, DevOps, and production support roles. My hands
 
 ## Education and credentials
 
-**B.E. in Computer Science**, SIMATS Engineering College, Saveetha University · 2025
+**B.E. in Computer Science**, SIMATS Engineering College, Saveetha University · 2021–2025 · CGPA 8.10/10
 
 - Oracle APEX Cloud Developer Certified Professional
 - Oracle Cloud Infrastructure 2024 Generative AI Certified Professional

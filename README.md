@@ -1,10 +1,10 @@
 <p align="center">
-  <img width="100%" alt="Midnight navy banner for Gunasuriya C" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:071020,55:162C52,100:116D7A&amp;height=170&amp;section=header&amp;text=Gunasuriya%20C&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=37" />
+  <img width="100%" src="./developer-dashboard.svg" alt="Dark violet developer dashboard for Gunasuriya C, with an overview sidebar, three featured project cards, and tech stack tiles" />
 </p>
 
 <h1 align="center">Gunasuriya C</h1>
 <p align="center"><strong>Computer Science Graduate · Frontend Development · AWS &amp; Linux</strong></p>
-<p align="center"><a href="#featured-projects">Featured projects</a> · <a href="#tech-stack">Tech stack</a> · <a href="https://github.com/Gunasuriya259?tab=repositories">All repositories</a></p>
+<p align="center"><a href="#featured-projects">Featured projects</a> · <a href="#tech-stack">Tech stack</a> · <a href="https://github.com/Gunasuriya259?tab=repositories">All repositories</a> · <a href="https://github.com/Gunasuriya259#js-contribution-activity">GitHub activity</a></p>
 
 I build responsive web interfaces and work on projects that apply software to transport and monitoring. During my frontend internship at Mobility Intelligence Softwares, I built responsive pages, fixed UI issues, and collaborated through GitHub code reviews.
 

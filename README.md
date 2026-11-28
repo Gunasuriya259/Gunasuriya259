@@ -1,4 +1,4 @@
-<p align="center"><img src="./profile-banner.svg" width="720" alt="Violet profile banner" /></p>
+<p align="center"><img src="./midnight-violet-portfolio.svg" width="100%" alt="Midnight Violet portfolio dashboard for Gunasuriya C, featuring four repositories, a tech stack, and frontend internship experience" /></p>
 
 # Gunasuriya C
 

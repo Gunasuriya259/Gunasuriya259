@@ -1,4 +1,4 @@
-<p align="center"><img src="./developer-dashboard.svg" width="100%" alt="Midnight dashboard for Gunasuriya C showing featured projects and technical skills" /></p>
+<p align="center"><img src="./profile-forest.svg" width="100%" alt="Forest dashboard for Gunasuriya C showing featured projects and technical skills" /></p>
 
 <details>
 <summary>Lavender theme</summary>
@@ -8,9 +8,9 @@
 </details>
 
 <details>
-<summary>Forest theme</summary>
+<summary>Midnight theme</summary>
 
-<img src="./profile-forest.svg" width="100%" alt="Developer dashboard in the Forest theme" />
+<img src="./developer-dashboard.svg" width="100%" alt="Developer dashboard in the Midnight theme" />
 
 </details>
 

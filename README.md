@@ -2,6 +2,8 @@
 
 # Gunasuriya C
 
+[Open my interactive portfolio →](https://gunasuriya259.github.io/Gunasuriya259/)
+
 **Computer Science Graduate · AWS · Linux · SQL**
 
 I’m pursuing entry-level cloud, DevOps, and production support roles. My hands-on experience includes AWS services, Linux troubleshooting, log analysis, and system monitoring. As a frontend intern at Mobility Intelligence Softwares, I built responsive web interfaces and collaborated through Git and GitHub code reviews.

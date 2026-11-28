@@ -1,16 +1,26 @@
-## Hi there 👋
+<p align="center">
+  <img width="100%" alt="Midnight navy banner for Gunasuriya C" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:071020,55:162C52,100:116D7A&amp;height=170&amp;section=header&amp;text=Gunasuriya%20C&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=37" />
+</p>
 
-<!--
-**Gunasuriya259/Gunasuriya259** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Gunasuriya C</h1>
+<p align="center"><strong>Computer Science Graduate · Frontend Development · AWS &amp; Linux</strong></p>
+<p align="center"><a href="#featured-projects">Featured projects</a> · <a href="#tech-stack">Tech stack</a> · <a href="https://github.com/Gunasuriya259?tab=repositories">All repositories</a></p>
 
-Here are some ideas to get you started:
+I build responsive web interfaces and work on projects that apply software to transport and monitoring. During my frontend internship at Mobility Intelligence Softwares, I built responsive pages, fixed UI issues, and collaborated through GitHub code reviews.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | What I built |
+| --- | --- |
+| **Bus Travel Time Prediction** | Compared modified linear regression and support vector machine models for estimating bus travel time. |
+| **Notes Web App** | Built a browser-based interface for creating and managing notes with HTML, CSS, and JavaScript. |
+| **Waste Level Monitor** | Used Arduino, an ultrasonic sensor, and ESP8266 Wi-Fi to monitor waste levels and send alerts. |
+
+## Tech stack
+
+| Area | Tools |
+| --- | --- |
+| **Frontend** | HTML, CSS, Bootstrap, JavaScript, React |
+| **Programming &amp; data** | Java, C, SQL, MySQL |
+| **Cloud &amp; systems** | AWS EC2, S3, IAM, VPC, RDS, Linux |
+| **DevOps &amp; collaboration** | Git, GitHub, Ansible, Prometheus, Grafana, Splunk |

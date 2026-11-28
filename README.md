@@ -1,26 +1,39 @@
-<p align="center">
-  <img width="100%" src="./developer-dashboard.svg" alt="Dark violet developer dashboard for Gunasuriya C, with an overview sidebar, three featured project cards, and tech stack tiles" />
-</p>
+<p align="center"><img src="./profile-banner.svg" width="720" alt="Violet profile banner" /></p>
 
-<h1 align="center">Gunasuriya C</h1>
-<p align="center"><strong>Computer Science Graduate · Frontend Development · AWS &amp; Linux</strong></p>
-<p align="center"><a href="#featured-projects">Featured projects</a> · <a href="#tech-stack">Tech stack</a> · <a href="https://github.com/Gunasuriya259?tab=repositories">All repositories</a> · <a href="https://github.com/Gunasuriya259#js-contribution-activity">GitHub activity</a></p>
+# Gunasuriya C
 
-I build responsive web interfaces and work on projects that apply software to transport and monitoring. During my frontend internship at Mobility Intelligence Softwares, I built responsive pages, fixed UI issues, and collaborated through GitHub code reviews.
+**Computer Science Graduate · AWS · Linux · SQL**
 
-## Featured projects
+I’m pursuing entry-level cloud, DevOps, and production support roles. My hands-on experience includes AWS services, Linux troubleshooting, log analysis, and system monitoring. As a frontend intern at Mobility Intelligence Softwares, I built responsive web interfaces and collaborated through Git and GitHub code reviews.
 
-| Project | What I built |
+[LinkedIn](https://www.linkedin.com/in/gunasuriya-c-496608423/) · [All repositories](https://github.com/Gunasuriya259?tab=repositories)
+
+## Featured repositories
+
+| Repository | Focus |
 | --- | --- |
-| **Bus Travel Time Prediction** | Compared modified linear regression and support vector machine models for estimating bus travel time. |
-| **Notes Web App** | Built a browser-based interface for creating and managing notes with HTML, CSS, and JavaScript. |
-| **Waste Level Monitor** | Used Arduino, an ultrasonic sensor, and ESP8266 Wi-Fi to monitor waste levels and send alerts. |
+| [MIS Internship](https://github.com/Gunasuriya259/MIS-Internship) | Frontend internship work |
+| [Frontend Project 1](https://github.com/Gunasuriya259/Frontend-Project-1) | Frontend development |
+| [Little Lemon Database](https://github.com/Gunasuriya259/Little-Lemon-database) | SQL and relational databases |
+| [Database Engineer Capstone](https://github.com/Gunasuriya259/Database-Engineer-Capstone) | Database engineering |
 
-## Tech stack
+## Technical skills
 
-| Area | Tools |
-| --- | --- |
-| **Frontend** | HTML, CSS, Bootstrap, JavaScript, React |
-| **Programming &amp; data** | Java, C, SQL, MySQL |
-| **Cloud &amp; systems** | AWS EC2, S3, IAM, VPC, RDS, Linux |
-| **DevOps &amp; collaboration** | Git, GitHub, Ansible, Prometheus, Grafana, Splunk |
+- **Cloud and systems** · AWS EC2, S3, IAM, VPC, RDS, and Linux
+- **Troubleshooting and monitoring** · `systemctl`, `journalctl`, `grep`, Prometheus, Grafana, and Splunk
+- **Automation and version control** · Ansible, Git, and GitHub
+- **Development** · Java, C, SQL, HTML, CSS, Bootstrap, JavaScript, and React
+
+## Selected résumé projects
+
+- **Bus Travel & Arrival Time Prediction** · Compared machine learning models to estimate bus arrival times.
+- **Notes Web Application** · Built a responsive browser app for creating, viewing, and managing notes.
+- **Smart Waste Level Monitoring System** · Combined Arduino, an ultrasonic sensor, and ESP8266 Wi-Fi to monitor bin fill levels and send alerts.
+
+## Education and credentials
+
+**B.E. in Computer Science**, SIMATS Engineering College, Saveetha University · 2025
+
+- Oracle APEX Cloud Developer Certified Professional
+- Oracle Cloud Infrastructure 2024 Generative AI Certified Professional
+- AWS Cloud Practitioner Essentials coursework

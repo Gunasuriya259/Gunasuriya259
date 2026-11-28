@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" data-theme="midnight">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gunasuriya C, Computer Science graduate. Explore my projects, cloud and DevOps skills, and frontend internship.">
+<meta name="color-scheme" content="dark light">
+<title>Gunasuriya C | Developer Portfolio</title>
+<script>
+try {
+  const preference = localStorage.getItem('portfolio-theme');
+  if (['midnight', 'lavender', 'forest'].includes(preference)) document.documentElement.dataset.theme = preference;
+} catch {}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#10101b;--panel:#19192a;--soft:#222239;--ink:#f7f5ff;--muted:#bcb9d5;--accent:#c3a4ff;--line:#373450;--button:#d9c3ff;--on:#211236;--art:#242047;--glow:#9263ff}
+[data-theme=lavender]{color-scheme:light;--bg:#f1ebfb;--panel:#fffaff;--soft:#f1e7fc;--ink:#251639;--muted:#624d77;--accent:#6835a9;--line:#e2d2f2;--button:#6935a7;--on:#fff;--art:#e5cff9;--glow:#b68be9}
+[data-theme=forest]{color-scheme:light;--bg:#edf3ec;--panel:#fcfefb;--soft:#e7f2e8;--ink:#142f24;--muted:#436353;--accent:#176743;--line:#cedfd2;--button:#155f40;--on:#fff;--art:#c3dec8;--glow:#59a87e}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:2rem}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}button,select{font:inherit}button,select,a{touch-action:manipulation}:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.shell{max-width:1390px;margin:auto;padding:0 clamp(14px,3vw,42px) 30px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:21px 0}.brand{font-weight:800;color:var(--ink);letter-spacing:-.025em}.brand b{margin-right:8px;color:var(--accent);font-family:monospace}.theme{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:.85rem}select,button{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:7px 10px}button{cursor:pointer}.layout{display:grid;grid-template-columns:218px minmax(0,1fr);gap:18px;align-items:start}.panel{background:var(--panel);border:1px solid var(--line);border-radius:17px;box-shadow:0 8px 26px #0000000c}.side{padding:21px;position:sticky;top:18px;background:linear-gradient(155deg,var(--soft),var(--panel) 65%)}[data-theme=forest] .side{--panel:#102e24;--soft:#1b4936;--ink:#f1fbf4;--muted:#bbd8c7;--accent:#baf6cf;--line:#407358;color:var(--ink)}.avatar{width:74px;height:74px;display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:20px;background:var(--soft);color:var(--accent);font-weight:800;font-size:1.5rem}.avatar img{position:absolute;inset:0;width:100%;height:100%}.side h2{font-size:1.15rem;margin:12px 0 0}.side p{margin:3px 0 13px}.muted{color:var(--muted)}.side nav{display:grid;gap:3px;border-top:1px solid var(--line);padding-top:12px;margin-top:18px}.side nav a{display:flex;gap:11px;padding:8px 9px;color:var(--ink);border-radius:8px}.side nav a:hover,.side nav a:focus-visible{background:var(--soft)}.side nav b{color:var(--accent);width:1em;text-align:center}main{min-width:0;display:grid;gap:16px}.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr);overflow:hidden;background:radial-gradient(ellipse at top right,var(--art),var(--panel) 64%)}.intro{padding:clamp(22px,4vw,45px);align-self:center}.intro p{margin:0 0 12px}.intro .hello{color:var(--accent);font-weight:700;margin-bottom:2px}.intro h1{font-size:clamp(2.4rem,5.3vw,5rem);line-height:1.0;letter-spacing:-.074em;margin:0 0 14px}.intro h1 span{color:var(--accent)}.roles{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.pill{display:inline-block;border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:3px 9px;font-size:.76rem;font-weight:650}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}.action{padding:8px 12px;border-radius:9px;border:1px solid var(--line);color:var(--ink);font-weight:700}.primary{background:var(--button);border-color:transparent;color:var(--on)}.art{display:grid;place-items:center;padding:24px;min-width:0;background:repeating-linear-gradient(90deg,transparent 0 35px,var(--line) 36px 37px),repeating-linear-gradient(0deg,transparent 0 35px,var(--line) 36px 37px);mask-image:linear-gradient(90deg,transparent 0,black 17%)}.terminal{width:100%;max-width:340px;transform:rotate(-4deg);border:1px solid #7d739e;border-radius:13px;background:#171626;color:#e8ddff;box-shadow:10px 18px 46px #10092566,0 0 32px var(--glow);overflow:hidden;font:clamp(.65rem,1.25vw,.93rem)/1.75 ui-monospace,monospace}.terminal header{background:#26243c;padding:7px 14px;color:#cfc3e3}.terminal pre{padding:13px;margin:0;white-space:pre-wrap}.terminal strong{color:#bc9eff}.terminal em{color:#a6efc2;font-style:normal}.stats,.grid,.pair{display:grid;gap:12px}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.metric{padding:13px}.metric strong{display:block;font-size:1.27rem;color:var(--accent)}.metric span{font-size:.84rem;color:var(--muted)}.section{padding:17px}.section h2{font-size:1.12rem;margin:0 0 13px}.section h3{font-size:1rem;margin:8px 0 4px}.section p{margin:3px 0 10px}.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.card{border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--soft)}.card p{font-size:.88rem;color:var(--muted)}.visual{height:112px;display:grid;place-items:center;overflow:hidden;color:#e9dcff;background:radial-gradient(ellipse at top right,#7653ba,#19152e 82%);border-radius:8px;padding:14px}.visual.notes{background:radial-gradient(ellipse at top right,#4471a1,#17243e 82%)}.visual.iot{background:radial-gradient(ellipse at top right,#338165,#102c29 82%)}.visual small{font-weight:700}.bars{height:38px;display:flex;align-items:end;gap:7px}.bars i{display:block;width:13px;border-radius:3px 3px 0 0;background:#dbc8ff}.bars i:nth-child(1){height:46%}.bars i:nth-child(2){height:64%}.bars i:nth-child(3){height:55%}.bars i:nth-child(4){height:86%}.bars i:nth-child(5){height:100%}.note-preview{transform:rotate(-7deg);background:#dfebff;color:#1c3e68;padding:6px 17px;border-radius:5px;box-shadow:11px 8px #b4c6ea}.sensor{border:2px solid #a4f0d0;border-radius:7px;padding:3px 12px;font:bold .85rem monospace;box-shadow:0 0 14px #a4f0d055}.tags,.filters{display:flex;flex-wrap:wrap;gap:6px}.filters{margin-bottom:12px}.filters[hidden]{display:none}.filters button[aria-pressed=true]{background:var(--button);color:var(--on);font-weight:700}.skills{display:flex;flex-wrap:wrap;gap:7px}.skills span{padding:7px 11px;border:1px solid var(--line);background:var(--soft);border-radius:8px}.skills span[hidden]{display:none}.pair{grid-template-columns:1fr 1fr}.timeline{border-left:2px solid var(--line);padding-left:13px}.timeline strong{color:var(--accent);font-size:.85rem}.repos{margin:0;padding-left:18px}.repos li+li{margin-top:5px}footer{font-size:.85rem;padding:3px;text-align:center}.skip{position:absolute;left:8px;top:8px;transform:translateY(-200%);background:var(--panel);padding:8px;z-index:2}.skip:focus{transform:none}
+@media(max-width:950px){.layout{grid-template-columns:175px minmax(0,1fr)}.side{padding:14px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.layout,.pair{grid-template-columns:1fr}.side{position:static;display:grid;grid-template-columns:auto 1fr;gap:0 12px;align-items:center}.side h2{margin:0}.side p{margin:0}.side nav{grid-column:1/-1;display:flex;flex-wrap:wrap;margin-top:10px}.side nav a{padding:5px 7px;font-size:.83rem}.avatar{width:55px;height:55px}.hero{grid-template-columns:1fr}.art{mask-image:none;padding:14px 20px 22px}.terminal{transform:none;font-size:.75rem}.intro{padding:22px}.top{padding:12px 0}}
+@media(max-width:445px){.grid{grid-template-columns:1fr}.theme label{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#overview">Skip to content</a>
+<div class="shell">
+<header class="top"><a class="brand" href="#overview"><b aria-hidden="true">&lt;/&gt;</b>Developer Portfolio</a><div class="theme"><label for="theme">Theme</label><select id="theme" aria-label="Color theme"><option value="lavender">Lavender</option><option value="midnight">Midnight</option><option value="forest">Forest</option></select></div></header>
+<div class="layout">
+<aside class="panel side">
+<div class="avatar"><span aria-hidden="true">GC</span><img id="avatar" src="https://avatars.githubusercontent.com/u/112631409?v=4&amp;s=148" alt="" width="74" height="74"></div>
+<div><h2>Gunasuriya C</h2><a href="https://github.com/Gunasuriya259">@Gunasuriya259</a><p class="muted">Dharmapuri, Tamil Nadu</p></div>
+<nav aria-label="Portfolio sections"><a href="#overview"><b aria-hidden="true">⌂</b>Overview</a><a href="#projects"><b aria-hidden="true">▧</b>Projects</a><a href="#skills"><b aria-hidden="true">◇</b>Tech stack</a><a href="#activity"><b aria-hidden="true">↗</b>GitHub activity</a><a href="#education"><b aria-hidden="true">◈</b>Education</a><a href="#contact"><b aria-hidden="true">✉</b>Contact</a></nav>
+</aside>
+<main id="overview">
+<section class="panel hero" aria-labelledby="name">
+<div class="intro"><p class="hello">Hi, I’m</p><h1 id="name">Gunasuriya <span>C</span></h1><div class="roles"><span class="pill">Cloud &amp; DevOps</span><span class="pill">Production Support</span><span class="pill">Software Development</span></div><p class="muted">Computer Science graduate with hands-on experience in AWS, Linux troubleshooting, and responsive web development.</p><div class="actions"><a class="action primary" href="#projects">View projects →</a><a class="action" href="https://www.linkedin.com/in/gunasuriya-c-496608423/">LinkedIn ↗</a></div></div>
+<div class="art" aria-hidden="true"><div class="terminal"><header>● ● ● &nbsp; guna@workspace</header><pre><strong>$</strong> whoami
+gunasuriya-c
+
+<strong>$</strong> cat interests.txt
+<em>aws · linux · monitoring
+java · sql · react</em>
+
+<strong>$</strong> <em>▌</em></pre></div></div>
+</section>
+<div class="stats" aria-label="Portfolio highlights"><div class="panel metric"><strong>2025</strong><span>Graduation year</span></div><div class="panel metric"><strong>8.10/10</strong><span>Degree CGPA</span></div><div class="panel metric"><strong>3</strong><span>Featured projects</span></div><div class="panel metric"><strong>1</strong><span>Frontend internship</span></div></div>
+<section id="projects" class="panel section">
+<div class="section-head"><h2>Featured projects</h2><a href="https://github.com/Gunasuriya259?tab=repositories">All repositories ↗</a></div>
+<div class="grid">
+<article class="card"><div class="visual" aria-hidden="true"><div class="bars"><i></i><i></i><i></i><i></i><i></i></div><small>Arrival time prediction</small></div><h3>Bus Travel &amp; Arrival Time Prediction</h3><p>Compared regression and machine learning models to predict bus arrival times from trip data.</p><div class="tags"><span class="pill">Google Colab</span><span class="pill">SVM</span><span class="pill">XGBoost</span></div></article>
+<article class="card"><div class="visual notes" aria-hidden="true"><div class="note-preview"><small>My notes</small><br>＋ New note</div></div><h3>Notes Web Application</h3><p>Built a responsive app for creating, viewing, and managing notes in the browser.</p><div class="tags"><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JavaScript</span></div></article>
+<article class="card"><div class="visual iot" aria-hidden="true"><div class="sensor">[ · · · ]</div><small>Fill level monitoring</small></div><h3>Smart Waste Level Monitoring</h3><p>Measured bin fill levels with an ultrasonic sensor and sent wireless alerts through an ESP8266.</p><div class="tags"><span class="pill">Arduino</span><span class="pill">ESP8266</span><span class="pill">C++</span></div></article>
+</div></section>
+<div class="pair">
+<section id="skills" class="panel section"><h2>Tech stack</h2>
+<div class="filters" aria-label="Filter skills" hidden><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="cloud" aria-pressed="false">Cloud</button><button type="button" data-filter="ops" aria-pressed="false">DevOps</button><button type="button" data-filter="dev" aria-pressed="false">Development</button></div>
+<div class="skills"><span data-group="cloud">AWS EC2</span><span data-group="cloud">S3</span><span data-group="cloud">IAM</span><span data-group="cloud">VPC</span><span data-group="cloud">RDS</span><span data-group="ops">Linux</span><span data-group="ops">Prometheus</span><span data-group="ops">Grafana</span><span data-group="ops">Splunk</span><span data-group="ops">Ansible</span><span data-group="ops">Git / GitHub</span><span data-group="dev">Java</span><span data-group="dev">C</span><span data-group="dev">SQL</span><span data-group="dev">HTML / CSS</span><span data-group="dev">Bootstrap</span><span data-group="dev">JavaScript</span><span data-group="dev">React</span></div>
+</section>
+<section id="activity" class="panel section"><h2>GitHub activity</h2><p class="muted">Explore my repositories and contribution calendar on GitHub.</p><ul class="repos"><li><a href="https://github.com/Gunasuriya259/MIS-Internship">MIS Internship</a></li><li><a href="https://github.com/Gunasuriya259/Frontend-Project-1">Frontend Project 1</a></li><li><a href="https://github.com/Gunasuriya259/Little-Lemon-database">Little Lemon Database</a></li><li><a href="https://github.com/Gunasuriya259/Database-Engineer-Capstone">Database Engineer Capstone</a></li></ul><div class="actions"><a class="action" href="https://github.com/Gunasuriya259#js-contribution-activity">View contribution activity ↗</a></div></section>
+</div>
+<div class="pair">
+<section id="education" class="panel section"><h2>Education &amp; credentials</h2><div class="timeline"><strong>2021–2025</strong><h3>B.E. in Computer Science</h3><p class="muted">SIMATS Engineering College, Saveetha University · Chennai</p></div><ul class="repos"><li>Oracle APEX Cloud Developer Certified Professional</li><li>Oracle Cloud Infrastructure 2024 Generative AI Certified Professional</li><li>AWS Cloud Practitioner Essentials coursework</li></ul></section>
+<section class="panel section"><h2>Experience</h2><div class="timeline"><strong>2025</strong><h3>Frontend Development Intern</h3><p class="muted">Mobility Intelligence Softwares</p><p>Built responsive, cross-browser interfaces with HTML, CSS, and JavaScript. Collaborated through GitHub code reviews and feature integration.</p></div></section>
+</div>
+<section id="contact" class="panel section"><h2>Contact</h2><p class="muted">Open to entry-level roles in cloud, DevOps, production support, and software development.</p><div class="actions"><a class="action primary" href="https://www.linkedin.com/in/gunasuriya-c-496608423/">Connect on LinkedIn ↗</a><a class="action" href="https://github.com/Gunasuriya259">GitHub ↗</a></div></section>
+<footer class="muted">Gunasuriya C · English &amp; Tamil</footer>
+</main></div></div>
+<script>
+const theme = document.querySelector('#theme');
+theme.value = document.documentElement.dataset.theme;
+theme.addEventListener('change', () => {
+  document.documentElement.dataset.theme = theme.value;
+  try { localStorage.setItem('portfolio-theme', theme.value); } catch {}
+});
+const filters = document.querySelector('.filters');
+const skills = document.querySelectorAll('.skills [data-group]');
+filters.hidden = false;
+filters.addEventListener('click', (event) => {
+  const button = event.target.closest('button[data-filter]');
+  if (!button) return;
+  const group = button.dataset.filter;
+  for (const item of filters.querySelectorAll('button')) {
+    item.setAttribute('aria-pressed', String(item === button));
+  }
+  for (const skill of skills) skill.hidden = group !== 'all' && skill.dataset.group !== group;
+});
+const avatar = document.querySelector('#avatar');
+avatar.addEventListener('error', () => avatar.remove());
+if (avatar.complete && !avatar.naturalWidth) avatar.remove();
+</script>
+</body>
+</html>
